@@ -34,7 +34,7 @@ O site não pede nome nem e-mail. Cada celular recebe um número sorteado, para 
 2. Crie quatro perguntas do tipo **Resposta curta**, com estes títulos, em minúsculas e sem acento: `sessao`, `pergunta`, `voto`, `aparelho`.
 3. Nas configurações, deixe desligados a coleta de e-mails e o limite de uma resposta por pessoa. Os dois exigem login.
 4. Clique em **Publicar** e permita respostas de qualquer pessoa com o link.
-5. Na aba **Respostas**, crie a planilha com o nome **Votação em sala (respostas)**. Não compartilhe essa planilha.
+5. Na aba **Respostas**, crie a planilha com o nome **Votação em sala (respostas)**. Não compartilhe essa planilha. Se ela ficar com outro nome, cole o endereço dela no campo `planilha` do painel.
 
 ### 3. Ligue o site à caixa de votos
 
