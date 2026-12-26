@@ -8,8 +8,7 @@ const PERGUNTAS = [
       "Custa mais caro",
       "É mais bonito",
       "Resolve o problema de quem usa",
-      "Tem mais recursos",
-      "Segue a moda do momento"
+      "Tem mais recursos"
     ]
   },
   {
