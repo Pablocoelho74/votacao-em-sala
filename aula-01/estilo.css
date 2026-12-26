@@ -1,0 +1,31 @@
+/* Folha de estilo da votação, versão da Aula 1.
+   Quase nada, de propósito: a página muda a cada aula. */
+
+/* A página inteira */
+body {
+  font-size: 20px;
+  margin: 20px;
+}
+
+/* A pergunta */
+h1 {
+  font-size: 28px;
+}
+
+/* Os botões: grandes o bastante para tocar com o dedo */
+button {
+  font-size: 20px;
+  padding: 12px;
+  margin: 4px;
+}
+
+/* Cada opção fica em uma linha */
+.opcao {
+  display: block;
+  text-align: left;
+}
+
+/* A opção em que você votou */
+.escolhida {
+  font-weight: bold;
+}
